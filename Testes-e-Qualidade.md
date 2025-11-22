@@ -1,4 +1,3 @@
-```markdown
 # Qualidade e Testes (TDD) 🧪
 
 O projeto segue a prática de **TDD (Test Driven Development)** e possui testes automatizados para garantir a segurança e estabilidade.

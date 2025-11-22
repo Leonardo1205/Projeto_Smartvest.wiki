@@ -10,3 +10,23 @@ O sistema é composto por três grandes blocos:
 3.  **Pipeline RAG:** O sistema de IA que busca informações e gera respostas.
 
 ## Diagrama C4 (Nível de Contêiner)
+
+
+## Padrões de Projeto
+
+### Backend (Python/FastAPI)
+
+O código foi estruturado em camadas para facilitar testes e manutenção:
+
+- Routes (/api): Controladores que recebem requisições HTTP.
+- Services (/services): Regras de negócio puras (ex: autenticação, chamada à LLM).
+- Repositories (/repositories): Acesso ao banco de dados (SQLAlchemy).
+- Models (/domain): Definição das entidades do sistema.
+
+### Inteligência Artificial (RAG)
+
+Foi utilizada a arquitetura Retrieval-Augmented Generation (RAG):
+
+- Ingestão: Textos oficiais (Gov.br) são processados e vetorizados (ingest_all.py).
+- Recuperação: Quando o usuário pergunta, buscamos os trechos mais relevantes no índice FAISS.
+- Geração: Enviamos apenas esses trechos confiáveis para o Gemini responder.

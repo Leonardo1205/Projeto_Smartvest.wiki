@@ -4,7 +4,7 @@ O **SmartVest** é uma aplicação educacional interativa focada em investimento
 
 ## 🚀 Funcionalidades Principais
 
-* **Chatbot com IA (RAG):** Tire dúvidas sobre investimentos e receba respostas baseadas em fontes oficiais (B3, Tesouro Nacional), sem "alucinações" ou recomendações financeiras.
+* **Chatbot com IA (RAG):** Tire dúvidas sobre investimentos e receba respostas baseadas em fontes oficiais (Gov.br), sem "alucinações" ou recomendações financeiras.
 * **Conteúdos Interativos:** Acesso a tópicos explicativos com vídeos.
 * **Autenticação Segura:** Login via E-mail/Senha ou Google (OAuth2).
 

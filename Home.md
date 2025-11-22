@@ -21,3 +21,4 @@ O **SmartVest** é uma aplicação educacional interativa focada em investimento
 * [[Guia de Instalação]] - Como rodar o projeto na sua máquina.
 * [[Arquitetura]] - Detalhes técnicos e diagrama C4.
 * [[Testes]] - Como executar a suíte de testes automatizados.
+* [[RFC]] 

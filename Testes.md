@@ -23,6 +23,14 @@ Testes de integração com *Mocking*.
 Testes de integração das rotas de usuário.
 * **Objetivo:** Garantir que o registro de novos usuários funcione e que o login gere tokens JWT válidos.
 
+### 4. Como Rodar os Testes
+
+No terminal do backend (com o ambiente virtual ativo):
+
+```bash
+pytest
+```
+
 ## Evidência de Execução
 
 Resultado da última execução da suíte de testes:

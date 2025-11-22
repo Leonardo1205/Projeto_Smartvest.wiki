@@ -4,7 +4,7 @@
 O projeto segue a prática de **TDD (Test Driven Development)** e possui testes automatizados para garantir a segurança e estabilidade.
 
 ## Ferramentas
-Utilizamos o **Pytest** para testes unitários e de integração.
+Foi utilizado o **Pytest** para testes unitários e de integração.
 
 ## Como Rodar os Testes
 

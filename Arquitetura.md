@@ -9,7 +9,7 @@ O sistema é composto por três grandes blocos:
 2.  **API RESTful:** Onde a lógica acontece (FastAPI).
 3.  **Pipeline RAG:** O sistema de IA que busca informações e gera respostas.
 
-## Diagrama C4 (Nível de Contêiner)
+## Diagrama de arquitetura (C4)
 
 
 ## Padrões de Projeto

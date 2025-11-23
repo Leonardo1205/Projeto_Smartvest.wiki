@@ -11,6 +11,7 @@ O sistema é composto por três grandes blocos:
 
 ## Diagrama de arquitetura (C4)
 
+![Diagrama de Arquitetura](https://github.com/Leonardo1205/Projeto_Smartvest/blob/dev/src/docs/arquitetura_smartvest.png)
 
 ## Padrões de Projeto
 

@@ -16,6 +16,10 @@ O **SmartVest** é uma aplicação educacional interativa focada em investimento
 * **IA:** Google Gemini (Modelo `gemini-2.5-flash`)
 * **Busca Vetorial:** FAISS + SentenceTransformers
 
+## Vídeo de demonstração
+
+**[Clique aqui para ver a demostração](https://youtu.be/1hPie6CXncA)**
+
 ## 📚 Navegação
 
 * [[Guia de Instalação]] - Como rodar o projeto na sua máquina.
